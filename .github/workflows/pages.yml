@@ -47,7 +47,7 @@ jobs:
         with:
           path: ${{ runner.temp }}/site
       - id: pages
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   sito:
     name: Il sito serve la versione giusta
