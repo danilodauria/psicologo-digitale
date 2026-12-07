@@ -46,7 +46,7 @@
     "test:dom": "node tests/dom-test.cjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "jsdom": "^31.0.1"
   }
 }
