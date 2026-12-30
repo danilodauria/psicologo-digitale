@@ -19,7 +19,7 @@ jobs:
     name: Verifiche
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
@@ -35,7 +35,7 @@ jobs:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Prepara l'artefatto pubblico
         run: |
           mkdir -p "$RUNNER_TEMP/site"
@@ -57,7 +57,7 @@ jobs:
       # Pages pubblica con qualche istante di ritardo e il browser tiene in
       # cache il service worker vecchio: senza questo controllo una versione
       # sbagliata resta invisibile finché qualcuno non apre il sito.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Verifica il service worker e i PDF pubblicati
         env:
